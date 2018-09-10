@@ -1,4 +1,3 @@
-Welcome to the Interview-coding-question-and-answer wiki!
 **Question:**Consider the following series: 1,1,2,3,4,9,8,27,16,81,32,243,64,729,128,2187…
 
 This series is a mixture of 2 series – all the odd terms in this series form a geometric series and all the even terms form yet another geometric series. Write a program to find the Nth term in the series.
