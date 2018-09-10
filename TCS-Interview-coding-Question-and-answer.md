@@ -5,4 +5,5 @@ This series is a mixture of 2 series – all the odd terms in this series form a
 The value N in a positive integer that should be read from STDIN. The Nth term that is calculated by the program should be written to STDOUT. Other than value of n th term,no other character / string or message should be written to STDOUT. For example , if N=16, the 16th term in the series is 2187, so only value 2187 should be printed to STDOUT.
 
 You can assume that N will not exceed 30.
+
 **Solution in this link:**https://github.com/PriyaRenu/Interview-coding-question-and-answer
